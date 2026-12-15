@@ -2,9 +2,34 @@ import Link from 'next/link';
 
 const menuItems = [
   {
+    href: '/cardapio-pt',
+    title: 'Cardápio (Português)',
+    description: 'Nosso cardápio completo em português',
+    cta: 'Ver cardápio',
+    icon: '🇧🇷',
+    gradient: 'from-green-500 to-emerald-600',
+  },
+  {
+    href: '/cardapio-en',
+    title: 'Menu (English)',
+    description: 'Our complete menu in English',
+    cta: 'View menu',
+    icon: '🇺🇸',
+    gradient: 'from-blue-500 to-indigo-600',
+  },
+  {
+    href: '/cardapio-es',
+    title: 'Menú (Español)',
+    description: 'Nuestro menú completo en español',
+    cta: 'Ver menú',
+    icon: '🇪🇸',
+    gradient: 'from-red-500 to-amber-500',
+  },
+  {
     href: '/pizzas',
     title: 'Cardápio de Pizzas',
     description: 'Nossas pizzas artesanais em português',
+    cta: 'Ver cardápio',
     icon: '🍕',
     gradient: 'from-red-500 to-orange-500',
   },
@@ -12,6 +37,7 @@ const menuItems = [
     href: '/pizzas-ingles',
     title: 'Pizza Menu',
     description: 'Our artisan pizzas in English',
+    cta: 'View menu',
     icon: '🌍',
     gradient: 'from-blue-500 to-cyan-500',
   },
@@ -19,6 +45,7 @@ const menuItems = [
     href: '/forneria-praia',
     title: 'Cardápio da Praia',
     description: 'Menu especial da nossa unidade na praia',
+    cta: 'Ver cardápio',
     icon: '🏖️',
     gradient: 'from-amber-500 to-yellow-500',
   },
@@ -82,7 +109,7 @@ export default function Home() {
 
                 {/* Arrow */}
                 <div className="mt-6 flex items-center text-amber-500 font-medium">
-                  <span className="mr-2">Ver cardápio</span>
+                  <span className="mr-2">{item.cta}</span>
                   <svg
                     className="w-5 h-5 transform group-hover:translate-x-1 transition-transform"
                     fill="none"
